@@ -148,7 +148,7 @@ public interface WorkitemClientApi {
      * Find a work item. Introduced in GitLab 15.1: **Status**: Experiment.
      */
     @Query("workItem")
-    WorkItem workItem(@Name("id") @NonNull WorkItemID id);
+    WorkItem workItem(@Name("id") @NonNull WorkItemID id, @NestedParameter("widgets.labels") @Name("after") String labelsAfter);
 
     /**
      * Find work items by their reference. Introduced in GitLab 16.7: **Status**: Experiment.

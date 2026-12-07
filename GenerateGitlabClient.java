@@ -402,6 +402,18 @@ class GenerateGitlabClient {
                                 .setTypeKind(Kind.OBJECT)
                                 .setTypeName(SchemaUtil.getQueryType(schema)
                                         .getName())
+                                .setFieldName("workItem")
+                                .addNestedParameter(new NestedParameter()
+                                        .setGraphQlNestedParameterPath("widgets.labels")
+                                        .setGraphQlName("after")
+                                        .setParameterType("String") //
+                                        .setParameterName("labelsAfter") //
+                                ) //
+                        )
+                        .addHint(new FieldHint()
+                                .setTypeKind(Kind.OBJECT)
+                                .setTypeName(SchemaUtil.getQueryType(schema)
+                                        .getName())
                                 .setFieldName("boardList")
                                 .setJavaMethodName("getIssueBoardList") //
                         )
