@@ -947,8 +947,8 @@ class GenerateGitlabClient {
                                 // .addIncludeName("description") //
                                 // .addIncludeName("emoji") //
                                 .addIncludeName("name") //
-                                .addIncludeName("unicode") //
-                                .addIncludeName("unicodeVersion") //
+                                // .addIncludeName("unicode") //
+                                // .addIncludeName("unicodeVersion") //
                         // .addIncludeName("user") //
                         ) //
                         .addFilter(new FieldsFilter()

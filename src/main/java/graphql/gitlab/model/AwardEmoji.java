@@ -15,16 +15,6 @@ public class AwardEmoji {
      */
     private String name;
 
-    /**
-     * Emoji in Unicode.
-     */
-    private String unicode;
-
-    /**
-     * Unicode version for the emoji.
-     */
-    private String unicodeVersion;
-
     public String getName() {
         return name;
     }
@@ -34,27 +24,9 @@ public class AwardEmoji {
         return this;
     }
 
-    public String getUnicode() {
-        return unicode;
-    }
-
-    public AwardEmoji setUnicode(String unicode) {
-        this.unicode = unicode;
-        return this;
-    }
-
-    public String getUnicodeVersion() {
-        return unicodeVersion;
-    }
-
-    public AwardEmoji setUnicodeVersion(String unicodeVersion) {
-        this.unicodeVersion = unicodeVersion;
-        return this;
-    }
-
     @Override
     public int hashCode() {
-        return Objects.hash(name, unicode, unicodeVersion);
+        return Objects.hash(name);
     }
 
     @Override
@@ -66,12 +38,12 @@ public class AwardEmoji {
         if (getClass() != obj.getClass())
             return false;
         AwardEmoji other = (AwardEmoji) obj;
-        return Objects.equals(name, other.name) && Objects.equals(unicode, other.unicode) && Objects.equals(unicodeVersion, other.unicodeVersion);
+        return Objects.equals(name, other.name);
     }
 
     @Override
     public String toString() {
-        return "AwardEmoji [name=" + name + ", unicode=" + unicode + ", unicodeVersion=" + unicodeVersion + "]";
+        return "AwardEmoji [name=" + name + "]";
     }
 
 }
